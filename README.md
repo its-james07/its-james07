@@ -7,7 +7,6 @@ Bachelor's student in Kathmandu, Nepal. I build Fullstack Web Applications and d
 - 🎓 6th-semester bachelor's student
 - 🎨 Graphic design lead at Hult Prize
 - ☕ Learning Java and Spring Boot, with a focus on backend and distributed systems
-- 🔭 Looking for an internship where I can combine design and development
 
 ## Projects
 
