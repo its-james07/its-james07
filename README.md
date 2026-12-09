@@ -20,20 +20,11 @@ A public transport companion app for a city. Riders pick a route, see live vehic
 A multi-vendor platform for pet products. Sellers manage stores, products and orders, and admins verify sellers and products. Payments work through eSewa and Cash on Delivery.
 - **Stack:** HTML, CSS, JavaScript, PHP, MySQL
 
-### 🌐 Portfolio Website
-My personal portfolio, built from my own Figma design. It is responsive and mobile-friendly.
-- 🔗 [Live site](#)
-
 ## Skills
 
-**Backend:** Java, Spring Boot, Gradle, PHP, MySQL
+**Backend:** Java, Spring Boot, Gradle, PHP, MySQL, MongoDB
 **Frontend:** HTML, CSS, JavaScript, React
-**Design:** Figma, graphic design, UI/UX
+**Design:** Figma, Canva
 **Tools:** Git, GitHub, VS Code
+**AI Tools** Claude, Chatgpt, Gemini
 
-## Connect with me
-
-- 🌐 Portfolio: [your-link](#)
-- 💼 LinkedIn: [your-link](#)
-- 📧 Email: your-email@example.com
-- 📘 Facebook: [your-link](#)
